@@ -1,0 +1,44 @@
+# ERI — Intelligent Post-Attack Information Filtering and Attack Analysis System
+# Part 1 Dependencies
+#
+# Install with:  python -m pip install -r requirements.txt
+
+# --- Web framework ---
+fastapi>=0.136.0
+uvicorn>=0.46.0
+
+# --- Frontend ---
+streamlit>=1.58.0
+streamlit-option-menu>=0.4.0
+
+# --- Data ---
+pandas>=3.0.0
+plotly>=6.8.0
+
+# --- Validation & config ---
+pydantic>=2.13.0
+pydantic-settings>=2.15.0
+
+# --- Database ---
+sqlalchemy>=2.0.0
+
+# --- File I/O ---
+aiofiles>=24.0.0
+python-multipart>=0.0.27
+
+# --- HTTP client (for dashboard → backend calls) ---
+requests>=2.34.0
+httpx>=0.28.0
+
+# --- Testing ---
+pytest>=9.0.0
+pytest-asyncio>=1.4.0
+
+# Part 2 Dependencies
+# Match the version used to serialize the bundled relevance model.
+scikit-learn==1.9.0
+xgboost>=3.0.0
+shap>=0.50.0
+networkx>=3.5
+joblib>=1.5.0
+numpy>=1.26.0
